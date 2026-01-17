@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:/Users/L'EXPERT/Downloads",
+        "C:/Users/L'EXPERT/Desktop"
+      ]
+    },
+    "courseServer": {
+      "command": "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-jar",
+        "C:\\Users\\L'EXPERT\\IdeaProjects\\my-mcp-server\\target\\my-mcp-server-0.0.1-SNAPSHOT.jar"
+      ]
+    },
+    "studentServer": {
+      "command": "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-jar",
+        "C:\\Users\\L'EXPERT\\IdeaProjects\\mcp-student-service\\target\\mcp-student-service-0.0.1-SNAPSHOT.jar"
+      ]
+    },
+    "profServer": {
+      "command": "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-jar",
+        "C:\\Users\\L'EXPERT\\IdeaProjects\\mcp-prof-service\\target\\mcp-prof-service-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
